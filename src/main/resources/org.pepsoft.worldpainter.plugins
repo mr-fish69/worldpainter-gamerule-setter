@@ -1,0 +1,7 @@
+{
+  "name": "Game Rules",
+  "version": "${project.version}",
+  "classes": [
+    "org.gamerules.GameRulesPlugin"
+  ]
+}
